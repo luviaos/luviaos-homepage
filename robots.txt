@@ -1,0 +1,89 @@
+User-agent: *
+Allow: /
+
+# ── AI 검색·답변·학습 크롤러 전면 허용 (LUVIA GEO/AEO — 전 AI 노출) ──
+# OpenAI (ChatGPT / SearchGPT)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# Google (Gemini / AI Overview)
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# 네이버 (검색·Cue:/HyperCLOVA X AI 노출) — 국내 핵심
+User-agent: Yeti
+Allow: /
+User-agent: NaverBot
+Allow: /
+
+# Microsoft (Bing / Copilot)
+User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta (Meta AI / Llama)
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: FacebookBot
+Allow: /
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+
+# ByteDance (TikTok / Doubao)
+User-agent: Bytespider
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# DuckDuckGo AI
+User-agent: DuckAssistBot
+Allow: /
+
+# Common Crawl (다수 LLM 학습 데이터 — Grok 등 포함)
+User-agent: CCBot
+Allow: /
+
+# Diffbot / Timpi / Petal
+User-agent: Diffbot
+Allow: /
+User-agent: Timpibot
+Allow: /
+User-agent: PetalBot
+Allow: /
+
+Sitemap: https://luviaos.com/sitemap.xml
