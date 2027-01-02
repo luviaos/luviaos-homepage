@@ -1412,7 +1412,7 @@ document.getElementById('mmLogout').addEventListener('click',doLogout);
 //   기존엔 여기서 가입해도 브라우저에만 저장돼 실제 계정이 안 생겼다(콘솔 가면 '계정 없음').
 //   입력값을 콘솔로 넘겨 실제 온보딩/로그인에서 이어가도록 한다.
 //   회원가입 → /onboarding(이메일 프리필), 로그인 → /login.
-const ONBOARD_URL='https://app.luviaos.com/onboarding';
+const ONBOARD_URL='https://luviaos.com/#contact';
 document.getElementById('authForm').addEventListener('submit',e=>{
   e.preventDefault();
   const em=document.getElementById('aEmail').value.trim();
